@@ -1,8 +1,10 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styles/poll-form.css">
 </head>
 <body>
     <header>
@@ -12,26 +14,39 @@
         <form>
             <fieldset>
                 <legend>Contact Information</legend>
+
+                <div class="form-item label-narrow">
                 <label>Full Name: <input type="text" name="fullname" required></label>
-                <label>Email: <input type="text" name="useremail" required></label>
+                </div>
+                <br>
+                <div class="form-item label-narrow">
+                    <label>Email: <input type="text" name="useremail" required></label>
+                </div>
+
             </fieldset>
             <fieldset>
                 <legend>Questions</legend>
                 <label for="quantity">What is your favorite browser?</label>
-                <select name="quantity" id="quantity">
-                    <option value="1">Chrome</option>
-                    <option value="2">Firefox</option>
-                    <option value="3">Opera</option>
-                    <option value="4">Safari</option>
-                    <option value="5">Edge</option>
-                </select>
-
-                <label for="pet">Do you have a household pet?</label>
-                <input type="checkbox" id="pet" name="pet">
-
-                <label for="places">List the places you have lived: </label>
-                <textarea name="places" id="places" rows="4" placeholder="Hamburg Germany, Sofia Bulgaria, Madrid Spain"></textarea>
-                
+                <div class="form-item label-wide">
+                    <select name="quantity" id="quantity">
+                        <option value="1">Chrome</option>
+                        <option value="2">Firefox</option>
+                        <option value="3">Opera</option>
+                        <option value="4">Safari</option>
+                        <option value="5">Edge</option>
+                    </select>
+                </div>
+                <br>
+                <div class="form-item label-wide">
+                    <label for="pet">Do you have a household pet?</label>
+                    <input type="checkbox" id="pet" name="pet">
+                </div>
+                <br>
+                <div class="form-item">
+                    <label for="places">List the places you have lived: </label>
+                    <textarea name="places" id="places" rows="4" placeholder="Hamburg Germany, Sofia Bulgaria, Madrid Spain"></textarea>
+                </div>
+                <br>
                 <button type="submit">Submit Poll</button>
             </fieldset>
         </form>
