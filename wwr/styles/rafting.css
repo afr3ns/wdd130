@@ -241,6 +241,11 @@ figure{
     gap: 25px;
 }
 
+section h2{
+    background-color: var(--accent1-color);
+    transform: translateY(-10px);
+}
+
 
 footer{
     max-width: 1200px;
