@@ -195,6 +195,8 @@ input[type="checkbox"] {
     justify-self: center;
     padding: 15px;
     font-size: large;
+    text-align: center;
+    padding: 0.4rem;
 }
 
 .form-text textarea{
@@ -202,11 +204,6 @@ input[type="checkbox"] {
     height: 100px;
     padding: 8px;
     font-size: 16px;
-}
-
-.form-text {
-    text-align: center;
-    padding: 0.4rem;
 }
 
 .form-checkbox{
