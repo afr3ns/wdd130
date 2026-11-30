@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Splash Rafting Contact Page</title>
+    <meta name="description" content="Contact page for Splash Rafting. This is where you can contact us.">
+    <meta name="author" content="David Danev">
+    <link rel="stylesheet" href="styles/contact.css">
+</head>
+<body>
+
+    <header>
+        <nav class="header-nav">
+            <img src="images/z-splash.png" alt="Splash Logo">
+            <div class="link">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1>
+            <p>Splash Rafting Company</p>
+        </h1>
+
+        <h2 class="h2-contacts">
+            <div class="p-contacts">
+                <p>Survey Rd</p>
+                <p>Athabasca Canada</p>
+                <p>+1 123 456 7890</p>
+                <p>info@splashrafting.com</p>
+            </div>
+        </h2>
+
+        <form>
+            <fieldset class="contact-layout">
+
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d12058.749203369387!2d-113.26671455431106!3d54.75015753221408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sbg!4v1795957220058!5m2!1sen!2sbg"
+                        width="370" height="370"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <div class="form-fields">
+
+                    <div class="form-item">
+                        <label>Name
+                            <input type="text" name="name" required>
+                        </label>
+                    </div>
+
+                    <div class="form-item">
+                        <label>Email
+                            <input type="email" name="useremail" required>
+                        </label>
+                    </div>
+
+                    <div class="form-radio">
+
+                        <p>Message Purpose</p>
+                        <label>
+                            <input type="radio" name="purpose" value="general" required>
+                            General Inquiry
+                        </label>
+
+                        <label>
+                            <input type="radio" name="purpose" value="reservation">
+                            Reservation Question
+                        </label>
+
+                        <label>
+                            <input type="radio" name="purpose" value="suggestion">
+                            Website Suggestion
+                        </label>
+
+                    </div>
+
+                    <div class="form-text">
+                        <p>Message</p>
+                        <textarea name="places" id="places" rows="4" placeholder="Type here"></textarea>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <label for="subscription">Please subscribe me to the monthly newsletter</label>
+                        <input type="checkbox" id="subscription" name="subscription">
+                    </div>
+                    
+                    <button type="submit">Get in Touch!</button>
+                </div>
+            </fieldset>
+        </form>
+
+       <section>
+            <h2>We Are Here to Help You!</h2>
+            <div class="adventure-img">
+                <figure>
+                    <img src="images/staffmember1.jpg" alt="Angela Smith">
+                    <figcaption>Angela Smith</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/staffmember2.jpg" alt="Joshua Archibald">
+                    <figcaption>Joshua Archibald</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/staffmember3.jpg" alt="Ryan Burbank">
+                    <figcaption>Ryan Burbank</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <p>©2026 Splash Rafting - David Danev</p>
+
+    <nav class="socialmedia">
+        <a href="https://facebook.com">
+            <img src="images/facebook_icon.jpg"
+                 alt="Facebook Icon" width="100" height="100">
+        </a>
+
+        <a href="https://instagram.com">
+            <img src="images/instagrammm.jpg"
+                 alt="Instagram Icon" width="100" height="100">
+        </a>
+
+        <a href="https://linkedin.com">
+            <img src="images/linkedin_icon.jpg"
+                 alt="LinkedIn Icon" width="100" height="100">
+        </a>
+    </nav>
+    </footer>
+
+</body>
+</html>
