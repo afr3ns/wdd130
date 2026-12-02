@@ -66,6 +66,43 @@ body {
   background: rgb(178, 178, 178);
 }
 
+.form-item {
+    margin-bottom: 25px;
+    font-size: x-large;
+}
+
+.form-item label {
+    display: grid;
+    grid-template-columns: 80px 200px;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.form-item input {
+    width: 200px;
+    height: 30px;
+    padding: 5px;
+}
+
+input[type="checkbox"] {
+    width: 29px;
+    height: 25px;
+    justify-self: flex-start;
+    cursor: pointer;
+    transform: translateY(7px);
+}
+
+.form-checkbox{
+    width: 385px;
+    overflow-wrap: normal;
+    transform: translateY(20px);
+}
+
+.newsletter{
+    transform: translateY(20px);
+}
+
 footer{
     margin: 15px auto;
     text-align: center;
