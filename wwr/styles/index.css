@@ -1,0 +1,83 @@
+
+:root{
+    --accent1-color: lightskyblue;
+}
+
+
+body {
+    background-image: url("two-athletic-man-floats-red-boat-river.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: black;
+    min-height: 100vh; 
+    display: flex;
+    background-size: 100%;
+}
+
+
+.adventure-content {
+    position: absolute;
+    top: 25%;
+    left: 38%;
+    transform: translateX(-60%);
+    width: 450px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.adventure-content h1 {
+    font-family: Arial, sans-serif;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 900;
+    line-height: 1.05;
+    margin: 15px 0 25px;
+}
+
+.eyebrow{
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 4px;
+}
+
+
+.adventure-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center; 
+}
+
+.adventure-buttons a {
+  background: var(--accent1-color);
+  color: #fff;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 800;
+  transition: background 0.3s;
+} 
+
+.adventure-buttons a:hover {
+  background: rgb(178, 178, 178);
+}
+
+footer{
+    margin: 15px auto;
+    text-align: center;
+    font-size: medium;
+    color: #fff;
+    border-top: 0.5px solid #fff;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.85;
+}
+
+
+
