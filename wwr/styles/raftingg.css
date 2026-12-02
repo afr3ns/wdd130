@@ -21,7 +21,7 @@ header{
     color: var(--accent2-color);
     width: 90%;
     margin: 15px auto 10px;
-    min-height: 130px;
+    height: 210px;
     border: 1px solid black;
 }
 
@@ -51,6 +51,7 @@ header, main, footer{
 h1, h2{
     font-family: var(--heading-font);
     color: black;
+    text-align: center;
 }
 
 nav, p, section, article{
@@ -124,11 +125,13 @@ nav a{
     height: auto;
     margin: 5px 20px 10px 20px;
     shape-outside: margin-box;
+    transform: translateY(-13px);
 }
 
 .history-text{
     text-align: justify;
     color: black;
+    line-height: 1.4;
 }
 
 
@@ -163,6 +166,10 @@ section{
     grid-template-columns: repeat(5, 1fr);
     gap: 20px;
     padding: 10px;
+    text-align: center;
+}
+.adventure-img figcaption{
+    transform: translateY(6px);
 }
 
 .adventure-img img{
@@ -191,14 +198,18 @@ section{
 }
 
 footer{
-    max-width: 1200px;
+    max-width: 760px;
+    height: 95px;
     margin: 0 auto 15px;
     padding: 15px 3%;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
     background-color: var(--accent1-color);
     border: 1px solid #777;
     color: black;
+}
+
+footer p{
+    font-size: 18px;
 }
